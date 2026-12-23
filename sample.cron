@@ -1,0 +1,7 @@
+SHELL=/bin/sh
+# m h dom mon dow command
+*/15 * * * * /usr/local/bin/sync
+0 24 * * * /usr/local/bin/report
+30 2 1-31 13 * /usr/local/bin/rotate
+@daily /usr/local/bin/backup
+5 4 * *
